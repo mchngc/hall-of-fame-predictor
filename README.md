@@ -2,7 +2,7 @@
 
 Can career batting statistics predict whether a player gets into the Hall of Fame, and which stat matters most?
 
-This started as a five-person team project for STAT 451 (Machine Learning) at UW–Madison with Rohan Chakravarthi, Ethan Wesley Foster, Ish Patel, and Giulia Popp. After the course, I reviewed our code, found a data-filtering bug, and rebuilt the pipeline. This repo is my rebuild.
+This started as a five-person team project for STAT 451 (Machine Learning) at UW–Madison with Rohan Chakravarthi, Ethan Wesley Foster, Ish Patel, and Giulia Popp. After the course, I reviewed our code, found a data-filtering bug, and rebuilt the pipeline. This repo is my rebuild. I used AI coding tools (Claude) to help write and debug the rebuild script.
 
 ## What I found
 
