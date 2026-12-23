@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# Data: download from the Lahman database (see README)
+data/*.csv
+data/*.zip
+
+# Generated files
+fixed_dataset_with_cv_probs.csv
+
+# OS / editor
+.DS_Store
+.vscode/
